@@ -47,4 +47,5 @@ public class Vector3ArrayHandleDisplay_Line : SVHandleDisplay
 
 		value = inPoints;
 	}
-}```
+}
+```
