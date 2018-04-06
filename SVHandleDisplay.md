@@ -48,4 +48,8 @@ public class Vector3ArrayHandleDisplay_Line : SVHandleDisplay
 		value = inPoints;
 	}
 }
+
+// Example Usage:
+[SVHandle(typeof(Vector3ArrayHandleDisplay_Line))]
+public Vector3[] MyVectorArray;
 ```
